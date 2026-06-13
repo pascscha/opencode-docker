@@ -1,0 +1,34 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "~/.config/opencode/MEMORY.md",
+  ],
+  "model": "nm2/local/qwen35moe",
+  "default_agent": "research",
+  "provider": {
+    "nm2": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "AI Provider",
+      "options": {
+        "apiKey": "{env:OPENCODE_API_KEY}",
+        "baseURL": "{env:OPENCODE_API_BASE_URL}"
+      },
+      "models": {
+        "local/qwen27": {
+          "name": "Smart (local Qwen3.6 27B)",
+          "limit": {
+            "context": 160000,
+            "output": 50000
+          }
+        },
+        "local/qwen35moe": {
+          "name": "Fast (local Qwen3.6 35A3B)",
+          "limit": {
+            "context": 262000,
+            "output": 50000
+          }
+        }
+      }
+    }
+  }
+}

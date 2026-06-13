@@ -1,0 +1,12 @@
+.env
+__pycache__/
+**/.venv
+opencode-config/node_modules/
+opencode-config/package.json
+opencode-config/bun.lock
+opencode-config/package-lock.json
+opencode-sessions/*
+!opencode-sessions/.gitkeep
+workspace/
+persist/*
+!persist/.gitkeep

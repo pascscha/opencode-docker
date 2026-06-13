@@ -1,0 +1,6 @@
+ddgs==9.14.4
+requests==2.34.2
+markdownify==1.2.2
+playwright==1.60.0
+numpy==2.4.6
+pandas==3.0.3
